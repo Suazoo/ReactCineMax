@@ -1,0 +1,461 @@
+/* ===== FONDO GENERAL ===== */
+body {
+  background: linear-gradient(120deg, #f7eaff 0%, #f5f6fa 70%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.pago-page {
+  min-height: 100vh;
+  width: 100vw;
+}
+
+/* ===== HEADER DE LA PELÍCULA ===== */
+.movie-header {
+  width: 100vw;
+  min-height: 148px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 0 0 28px 28px;
+  position: relative;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 24px #bc71b622;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.movie-header .overlay {
+  width: 100vw;
+  min-height: 148px;
+  background: linear-gradient(120deg, #a15be1d2 0%, #ba1e7de6 44%, #273c75cf 100%);
+  color: #fff;
+  padding: 32px 36px 16px 36px;
+  box-sizing: border-box;
+  border-radius: 0 0 28px 28px;
+  box-shadow: 0 7px 38px #bc71b652, 0 1px 8px #ae32c87a;
+  backdrop-filter: blur(4.2px) brightness(0.97);
+}
+
+.movie-header h1 {
+  font-size: 2.1rem;
+  font-weight: bold;
+  margin-bottom: 0;
+  color: #fff;
+  letter-spacing: 0.02em;
+  text-shadow: 0 3px 18px #ad60c9bb;
+}
+
+.movie-header p {
+  font-size: 1.07rem;
+  margin: 2px 0 6px 0;
+  color: #f7e3ff;
+}
+
+.classification {
+  background: #ed68b7;
+  color: #fff;
+  font-weight: 500;
+  padding: 2px 12px;
+  border-radius: 99px;
+  font-size: 0.98em;
+  box-shadow: 0 1px 8px #ed68b83b;
+}
+
+/* ===== GLASSMORPHISM CARDS ===== */
+.glassmorphism {
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  box-shadow: 0 2px 16px 0 #be4da236, 0 1.5px 4px #be4da222;
+  border: 1.2px solid rgba(217, 174, 250, 0.21);
+  transition: box-shadow 0.22s, transform 0.22s;
+}
+.glassmorphism:hover {
+  box-shadow: 0 10px 30px 2px #be4da288, 0 4px 12px #9a34ae18;
+  transform: translateY(-4px) scale(1.018);
+}
+
+/* ===== CONTENIDO CENTRAL ===== */
+.body {
+  display: flex;
+  gap: 44px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 14px 64px 14px;
+  align-items: flex-start;
+}
+
+/* ===== RESUMEN ===== */
+.summary-card {
+  min-width: 340px;
+  max-width: 420px;
+  width: 100%;
+  flex: 1 1 390px;
+  border-radius: 14px;
+  padding: 30px 36px 22px 36px;
+  margin-top: 34px;
+  align-self: flex-start;
+}
+
+.summary-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.summary-header h2 {
+  font-size: 1.35em;
+  font-weight: 800;
+  color: #ba1e7d;
+  margin: 0;
+  letter-spacing: 0.03em;
+}
+
+.countdown {
+  margin-left: auto;
+  background: #ffd6f7;
+  color: #a44f95;
+  font-weight: 600;
+  border-radius: 16px;
+  padding: 2px 15px;
+  font-size: 1.08em;
+  letter-spacing: 1.1px;
+}
+
+.summary-item {
+  margin: 10px 0 0 0;
+  display: flex;
+  justify-content: space-between;
+  color: #202034;
+  font-size: 1.02em;
+  font-weight: 500;
+}
+
+.summary-total {
+  margin-top: 18px;
+  font-size: 1.11em;
+  font-weight: bold;
+  color: #9833c4;
+  letter-spacing: 0.04em;
+}
+
+.detail-list {
+  margin-left: 18px;
+  margin-top: 4px;
+  margin-bottom: 0;
+  padding: 0;
+}
+
+.detail-list li {
+  color: #6e2886;
+  font-size: 0.98em;
+  list-style: disc inside;
+}
+
+/* ===== FORMULARIO Y PAYPAL ===== */
+.payment-section {
+  min-width: 340px;
+  max-width: 420px;
+  width: 100%;
+  flex: 1 1 390px;
+  border-radius: 14px;
+  padding: 30px 36px 28px 36px;
+  margin-top: 34px;
+  align-self: flex-start;
+}
+
+.pay-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.pay-tabs button {
+  padding: 10px 24px;
+  background: #f5e8fc;
+  color: #b52783;
+  border: none;
+  border-radius: 9px 9px 0 0;
+  font-size: 1.09em;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  transition: background 0.17s, color 0.19s, box-shadow 0.15s;
+  margin-right: 3px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.pay-tabs .active {
+  background: linear-gradient(90deg, #a44f95 60%, #ba1e7d 100%);
+  color: #fff;
+  box-shadow: 0 3px 14px #ba1e7d3b;
+}
+.pay-tabs button:not(.active):hover {
+  background: #ecd0f2;
+  color: #a44f95;
+  box-shadow: 0 3px 8px #ba1e7d12;
+}
+
+.payment-form h2 {
+  font-size: 1.13em;
+  color: #a94abd;
+  font-weight: 800;
+  margin-bottom: 6px;
+  margin-top: 14px;
+}
+
+.payment-form .row {
+  display: flex;
+  gap: 12px;
+}
+
+.payment-form .field {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 13px;
+}
+
+.payment-form .field label {
+  font-size: 1em;
+  font-weight: 500;
+  color: #ba1e7d;
+  margin-bottom: 3px;
+}
+
+.payment-form input[type="text"],
+.payment-form input[type="email"],
+.payment-form input[type="password"] {
+  padding: 8px 12px;
+  font-size: 1em;
+  border: 1.4px solid #efbae9;
+  border-radius: 7px;
+  margin-bottom: 1px;
+  outline: none;
+  transition: border 0.18s, background 0.15s;
+  background: #f7f6ff;
+}
+
+.payment-form input[type="text"]:focus,
+.payment-form input[type="email"]:focus,
+.payment-form input[type="password"]:focus {
+  border: 1.5px solid #ae4ecb;
+  background: #fff8ff;
+}
+
+.payment-form .club-card {
+  flex: 2 2 0;
+}
+
+.payment-form .btn-coupon {
+  height: 37px;
+  background: #ba1e7d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  font-weight: 600;
+  padding: 0 17px;
+  margin-left: 7px;
+  cursor: pointer;
+  align-self: flex-end;
+  transition: background 0.18s, transform 0.18s, box-shadow 0.18s;
+}
+.payment-form .btn-coupon:active {
+  transform: scale(0.97);
+  box-shadow: 0 2px 4px #ba1e7d32;
+}
+
+.payment-form .toggle {
+  margin: 9px 0 14px 0;
+  font-size: 0.99em;
+}
+
+.payment-form .card-inputs {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 4px;
+}
+.payment-form .card-inputs input[name="cvv"] {
+  max-width: 80px;
+}
+
+.payment-form .card-inputs input[name="vencimiento"] {
+  max-width: 100px;
+}
+
+.payment-form .sub-label {
+  font-size: 0.97em;
+  color: #888;
+  margin-bottom: 2px;
+  font-weight: 400;
+}
+
+.card-icons {
+  color: #2186cd;
+  font-size: 1.05em;
+  margin-left: 5px;
+  margin-bottom: 8px;
+  margin-top: 2px;
+}
+
+.payment-form .buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-back {
+  background: #faf2ff;
+  color: #b52783;
+  border: none;
+  border-radius: 7px;
+  padding: 10px 18px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.15s, transform 0.18s, box-shadow 0.18s;
+}
+.btn-back:hover {
+  background: #ecd0f2;
+}
+.btn-back:active {
+  transform: scale(0.97);
+  box-shadow: 0 2px 4px #ba1e7d32;
+}
+
+.btn-confirm {
+  background: #ba1e7d;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 10px 26px;
+  font-weight: bold;
+  font-size: 1.02em;
+  cursor: pointer;
+  transition: background 0.17s, transform 0.18s, box-shadow 0.18s;
+}
+.btn-confirm:hover {
+  background: #9833c4;
+}
+.btn-confirm:active {
+  transform: scale(0.97);
+  box-shadow: 0 2px 4px #ba1e7d32;
+}
+
+/* ===== MODAL DE ÉXITO (SIN QR) ===== */
+.qr-overlay {
+  position: fixed !important;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(40, 15, 48, 0.36);
+  z-index: 9999 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: all;
+}
+
+.qr-modal {
+  background: rgba(255,255,255,0.96);
+  border-radius: 20px;
+  padding: 34px 42px 22px 42px;
+  box-shadow: 0 10px 44px #b84fd679, 0 2px 18px #c7bbee18;
+  text-align: center;
+  color: #a44f95;
+  min-width: 320px;
+  min-height: 140px;
+  max-width: 95vw;
+  max-height: 95vh;
+  margin: auto;
+  backdrop-filter: blur(20px) saturate(140%);
+  animation: modalPop 0.36s cubic-bezier(.6,-0.28,.74,.05) 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+@keyframes modalPop {
+  0% { opacity: 0; transform: scale(0.75) translateY(100px);}
+  90% { opacity: 1; transform: scale(1.04) translateY(-6px);}
+  100% { opacity: 1; transform: scale(1) translateY(0);}
+}
+
+.qr-modal h3 {
+  font-size: 1.35em;
+  color: #ba1e7d;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.qr-modal button {
+  background: #ba1e7d;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 10px 26px;
+  font-weight: bold;
+  font-size: 1em;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background 0.17s, transform 0.18s, box-shadow 0.18s;
+}
+.qr-modal button:hover {
+  background: #9833c4;
+}
+.qr-modal button:active {
+  transform: scale(0.97);
+  box-shadow: 0 2px 4px #ba1e7d32;
+}
+
+/* ===== PAYPAL BUTTONS CONTAINER ===== */
+.paypal-buttons,
+.paypal-buttons-context {
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .body {
+    flex-direction: column;
+    max-width: 98vw;
+    gap: 22px;
+    padding: 0 8px 34px 8px;
+  }
+  .summary-card,
+  .payment-section,
+  .glassmorphism {
+    margin-top: 8px;
+    max-width: 98vw;
+    min-width: unset;
+    width: 98vw;
+    box-sizing: border-box;
+    padding: 26px 12px 18px 14px;
+    border-radius: 16px !important;
+  }
+  .qr-modal {
+    min-width: 80vw;
+    max-width: 97vw;
+    padding: 20px 9vw 15px 9vw;
+  }
+}
+
+@media (max-width: 520px) {
+  .movie-header .overlay {
+    padding: 13px 7vw 12px 7vw;
+    font-size: 0.97em;
+  }
+  .summary-card,
+  .payment-section,
+  .glassmorphism {
+    padding: 12px 2vw 9px 2vw;
+  }
+  .qr-modal {
+    padding: 12px 2vw 9px 2vw;
+  }
+}
